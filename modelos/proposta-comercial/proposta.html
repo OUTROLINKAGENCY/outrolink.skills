@@ -4,200 +4,216 @@
 <meta charset="utf-8">
 <title>Proposta comercial | OUTRO LINK</title>
 <style>
-@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500&family=Space+Grotesk:wght@500;700&display=swap');
-/* Modelo de proposta OUTRO LINK. Troque os campos em [COLCHETES]. Imprima em A4 (Salvar como PDF). */
-:root{--blue:#2458D3;--cyan:#5FA8FF;--navy:#0F1A2C;--deep:#0A1220;--ivory:#F4F1EA;--ink:#14213A;--mute:#5B6678;--line:#D9D4C7}
-*{box-sizing:border-box}
-@page{size:A4;margin:0}
-html,body{margin:0;background:#cfd3da;font-family:'Inter',sans-serif;color:var(--ink);-webkit-print-color-adjust:exact;print-color-adjust:exact}
-.page{width:210mm;height:297mm;margin:0 auto 10mm;background:var(--ivory);position:relative;overflow:hidden;page-break-after:always;display:flex;flex-direction:column}
-@media print{html,body{background:none}.page{margin:0}}
-h1,h2,h3{font-family:'Space Grotesk','Inter',sans-serif;margin:0;color:var(--navy);letter-spacing:-0.01em}
-.mono{font-family:'JetBrains Mono',ui-monospace,monospace;font-weight:500;letter-spacing:.14em;text-transform:uppercase;font-size:9pt}
-.ph{background:rgba(36,88,211,.10);border-bottom:1.5px dashed var(--blue);padding:0 3px;border-radius:3px;color:var(--blue);font-weight:600}
-.head{display:flex;justify-content:space-between;align-items:center;padding:14mm 18mm 0}
-.head img{height:9mm}
-.head .mono{color:var(--blue)}
-.body{padding:10mm 18mm 8mm;flex:1;display:flex;flex-direction:column;gap:7mm}
-.foot{padding:0 18mm 10mm;display:flex;justify-content:space-between;font-size:8.5pt;color:var(--mute)}
-h2{font-size:21pt;line-height:1.1}
-h3{font-size:12.5pt}
-p{margin:0;font-size:10.5pt;line-height:1.55}
-.lead{font-size:11.5pt;color:#26334d}
-.rule{height:2px;background:linear-gradient(90deg,var(--blue),var(--cyan),transparent);border:0;margin:0}
-ul{margin:0;padding-left:5mm;font-size:10.5pt;line-height:1.6}
-.card{background:#fff;border:1px solid var(--line);border-radius:3mm;padding:5mm}
-.grid2{display:grid;grid-template-columns:1fr 1fr;gap:5mm}
-.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:4mm}
-table{width:100%;border-collapse:collapse;font-size:10pt}
-th{text-align:left;font-family:'JetBrains Mono',monospace;font-size:8pt;letter-spacing:.12em;text-transform:uppercase;color:var(--blue);padding:2.5mm 3mm;border-bottom:2px solid var(--navy)}
-td{padding:2.8mm 3mm;border-bottom:1px solid var(--line);vertical-align:top}
-.pk{border:1.5px solid var(--line);border-radius:3mm;padding:4mm;background:#fff}
-.pk.on{border-color:var(--blue);background:#EEF3FF}
-.pk b{font-family:'Space Grotesk',sans-serif;font-size:12pt;color:var(--navy)}
-.pk .v{font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:15pt;color:var(--blue);margin-top:1.5mm}
-.pk small{display:block;color:var(--mute);font-size:8.5pt;margin-top:1mm;line-height:1.4}
-.step{display:flex;gap:4mm;align-items:flex-start}
-.step .n{flex:none;width:8mm;height:8mm;border-radius:50%;background:var(--blue);color:#fff;font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:10pt;display:flex;align-items:center;justify-content:center}
-.step b{display:block;font-size:10.5pt;color:var(--navy)}
-.step span{font-size:9.5pt;color:var(--mute)}
-.note{font-size:8.5pt;color:var(--mute);line-height:1.5}
-.sign{display:grid;grid-template-columns:1fr 1fr;gap:12mm;margin-top:auto}
-.sign div{border-top:1.5px solid var(--navy);padding-top:2mm;font-size:9pt;color:var(--mute)}
+@import url('https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@400;500;600;700&display=swap');
+/* Modelo de proposta OUTRO LINK. Paleta: azul #2458D3 · marfim #F4F1EA · navy #0F1A2C · branco #FFFFFF.
+   Troque os campos em [COLCHETES] (destacados). Imprima em A4: Salvar como PDF, sem margens, com gráficos de plano de fundo. */
+:root{--blue:#2458D3;--ivory:#F4F1EA;--navy:#0F1A2C;--white:#fff;--muted:rgba(15,26,44,.66);--line:rgba(15,26,44,.14)}
+*{box-sizing:border-box;margin:0;padding:0}
+@page{size:210mm 297mm;margin:0}
+html,body{background:#cfd3da}
+body{font-family:'Inter',sans-serif;color:var(--navy);font-size:9.4pt;line-height:1.5;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+.page{width:210mm;height:297mm;position:relative;overflow:hidden;page-break-after:always;background:#fff;margin:0 auto 8mm}
+.page:last-child{page-break-after:auto}
+@media print{html,body{background:#fff}.page{margin:0}}
+.d{font-family:'Anton','Roboto',sans-serif;font-weight:400;text-transform:uppercase;letter-spacing:.01em}
+.hd{position:absolute;left:18mm;right:18mm;top:11mm;display:flex;justify-content:space-between;align-items:center;padding-bottom:4mm;border-bottom:.3mm solid var(--line)}
+.hd img{height:8.2mm;display:block}
+.hd span{font-size:6.6pt;letter-spacing:.22em;text-transform:uppercase;color:var(--muted);font-weight:600}
+.ft{position:absolute;left:18mm;right:18mm;bottom:9mm;display:flex;justify-content:space-between;align-items:center;font-size:6.6pt;letter-spacing:.2em;text-transform:uppercase;color:var(--muted);font-weight:600}
+.ft b{font-family:'Anton';font-weight:400;font-size:10pt;letter-spacing:.06em;color:var(--blue)}
+.body{position:absolute;left:18mm;right:18mm;top:28mm;bottom:20mm}
+.eyebrow{font-size:6.8pt;letter-spacing:.24em;text-transform:uppercase;font-weight:700;color:var(--blue);margin-bottom:1.6mm}
+.opener{display:flex;align-items:flex-end;gap:5mm;margin-bottom:4mm}
+.num{font-family:'Anton';font-size:58pt;line-height:.82;color:var(--blue)}
+.opener h1{font-family:'Anton';font-weight:400;text-transform:uppercase;font-size:27pt;line-height:1;letter-spacing:.01em;color:var(--navy)}
+.pillbar{height:2.2mm;width:22mm;background:var(--blue);border-radius:2mm;margin:0 0 4.5mm}
+.lead{font-size:10.4pt;line-height:1.5;max-width:158mm;margin-bottom:5mm}
+h2{font-family:'Anton';font-weight:400;text-transform:uppercase;font-size:12.5pt;letter-spacing:.04em;margin:5mm 0 2.4mm;display:flex;align-items:center;gap:2.4mm}
+h2:before{content:"";width:4.6mm;height:2.2mm;border-radius:2mm;background:var(--blue);flex:none}
+h2.first{margin-top:0}
+h3{font-size:8.2pt;letter-spacing:.14em;text-transform:uppercase;font-weight:700;color:var(--blue);margin:0 0 1.6mm}
+p{margin-bottom:2mm}
+ul{list-style:none}
+li{position:relative;padding-left:5.2mm;margin-bottom:1.35mm}
+li:before{content:"";position:absolute;left:0;top:1.75mm;width:2.8mm;height:1.5mm;border-radius:1.5mm;background:var(--blue)}
+.cols{display:grid;gap:4mm}
+.c2{grid-template-columns:1fr 1fr}.c3{grid-template-columns:1fr 1fr 1fr}
+.card{background:var(--ivory);border-radius:4mm;padding:4.4mm 5mm}
+.card.w{background:#fff;border:.3mm solid var(--line)}
+.card.navy{background:var(--navy);color:#fff}
+.card.blue{background:var(--blue);color:#fff}
+.card.navy li:before,.card.blue li:before{background:#fff}
+.card li:last-child{margin-bottom:0}
+.card h4{font-family:'Anton';font-weight:400;text-transform:uppercase;font-size:11.5pt;letter-spacing:.03em;margin-bottom:1.6mm}
+.card .big{font-family:'Anton';font-size:22pt;line-height:1;color:var(--blue);margin-bottom:1mm}
+.card .sm{font-size:8pt;color:var(--muted)}
+.card.on{background:var(--blue);color:#fff}
+.card.on .big{color:#fff}.card.on .sm{color:rgba(255,255,255,.85)}
+.callout{border-radius:4mm;padding:5mm 6mm;background:var(--navy);color:#fff}
+.callout .q{font-family:'Anton';text-transform:uppercase;font-size:26pt;line-height:1.05;letter-spacing:.02em}
+.callout .q small{font-family:'Inter';font-size:10pt;text-transform:none;letter-spacing:0;opacity:.8}
+table{width:100%;border-collapse:separate;border-spacing:0;font-size:8.8pt;line-height:1.42}
+thead th{background:var(--navy);color:#fff;font-family:'Anton';font-weight:400;text-transform:uppercase;letter-spacing:.07em;font-size:8.6pt;text-align:left;padding:2.3mm 3.4mm}
+thead th:first-child{border-radius:3mm 0 0 0}thead th:last-child{border-radius:0 3mm 0 0}
+tbody td{padding:2.4mm 3.4mm;vertical-align:top;border-bottom:.3mm solid var(--line)}
+tbody tr:nth-child(even) td{background:var(--ivory)}
+tbody td:first-child{font-weight:700}
+.step{display:flex;gap:3mm;align-items:flex-start;padding:2.1mm 0;border-bottom:.3mm solid var(--line)}
+.step:last-child{border:0}
+.step .n{flex:none;width:7.4mm;height:7.4mm;border-radius:4mm;background:var(--blue);color:#fff;font-family:'Anton';font-size:9.5pt;display:flex;align-items:center;justify-content:center}
+.step b{display:block;font-size:8.8pt}.step span{color:var(--muted);font-size:8.4pt}
+.note{font-size:8pt;color:var(--muted)}
+.ph{background:var(--ivory);box-shadow:inset 0 -.5mm 0 var(--blue);padding:0 1.2mm;border-radius:1mm;font-weight:600}
+.card.navy .ph,.callout .ph,.cover .ph,.card.blue .ph,.card.on .ph{background:rgba(255,255,255,.16);box-shadow:inset 0 -.5mm 0 #fff;color:#fff}
+.mt{margin-top:4.5mm}.mt2{margin-top:3mm}
+.sign{position:absolute;left:18mm;right:18mm;bottom:0;display:grid;grid-template-columns:1fr 1fr;gap:12mm}
+.sign div{border-top:.4mm solid var(--navy);padding-top:2mm;font-size:8.4pt;color:var(--muted)}
 /* capa */
-.cover{background:var(--navy);background-image:radial-gradient(520px 340px at 10% -5%,rgba(36,88,211,.55),transparent 62%),radial-gradient(420px 360px at 105% 8%,rgba(95,168,255,.22),transparent 62%),linear-gradient(rgba(95,168,255,.06) 1px,transparent 1px),linear-gradient(90deg,rgba(95,168,255,.06) 1px,transparent 1px);background-size:auto,auto,11mm 11mm,11mm 11mm;color:#fff}
-.cover .top{padding:16mm 18mm 0;display:flex;justify-content:space-between;align-items:center}
-.cover .top img{height:11mm}
-.cover .top .mono{color:var(--cyan)}
-.cover .mid{padding:0 18mm;margin-top:62mm}
-.cover h1{color:#fff;font-size:44pt;line-height:1.02}
-.cover .for{margin-top:9mm;font-size:15pt;color:#cfe0ff}
-.cover .for .ph{color:#fff;background:rgba(95,168,255,.18);border-color:var(--cyan)}
-.cover .bot{margin-top:auto;padding:0 18mm 16mm;display:flex;flex-direction:column;gap:2mm;font-size:9.5pt;color:#b9c8e6}
-.cover .bot .ph{color:#fff;background:rgba(95,168,255,.18);border-color:var(--cyan)}
-.cover .line{height:3px;width:60mm;background:linear-gradient(90deg,var(--blue),var(--cyan));margin-top:8mm}
+.cover{background:var(--blue);color:#fff}
+.cover .ring{position:absolute;border-radius:200mm;border:.9mm solid rgba(255,255,255,.16)}
+.cover .logo{position:absolute;left:18mm;top:16mm;height:14mm}
+.cover .kicker{position:absolute;left:18mm;top:118mm;font-size:7.4pt;letter-spacing:.26em;text-transform:uppercase;font-weight:700;color:#fff;opacity:.9}
+.cover h1{position:absolute;left:18mm;top:126mm;font-family:'Anton';font-weight:400;text-transform:uppercase;font-size:76pt;line-height:.95;letter-spacing:.01em;color:#fff}
+.cover .pill{position:absolute;left:18mm;top:176mm;height:3mm;width:34mm;background:var(--ivory);border-radius:3mm}
+.cover .for{position:absolute;left:18mm;top:188mm;font-size:13pt;color:#fff}
+.cover .bot{position:absolute;left:18mm;right:18mm;bottom:16mm;display:flex;justify-content:space-between;font-size:8.6pt;color:#fff;border-top:.3mm solid rgba(255,255,255,.4);padding-top:4mm}
 </style>
 </head>
 <body>
 
 <!-- 1. CAPA -->
 <section class="page cover">
-  <div class="top"><img src="../logo_transparente_branca.png" alt="OUTRO LINK"><span class="mono">Proposta comercial</span></div>
-  <div class="mid">
-    <span class="mono" style="color:var(--cyan)">Estratégia e crescimento</span>
-    <h1 style="margin-top:4mm">Proposta<br>comercial</h1>
-    <div class="line"></div>
-    <div class="for">Preparada para <span class="ph">[Nome da empresa]</span></div>
-  </div>
+  <div class="ring" style="width:150mm;height:150mm;right:-50mm;top:-40mm"></div>
+  <div class="ring" style="width:110mm;height:110mm;right:-30mm;top:-20mm"></div>
+  <img class="logo" src="../logo_transparente_branca.png" alt="OUTRO LINK">
+  <div class="kicker">Estratégia e crescimento</div>
+  <h1>Proposta<br>comercial</h1>
+  <div class="pill"></div>
+  <div class="for">Preparada para <span class="ph">[Nome da empresa]</span></div>
   <div class="bot">
-    <span>Data: <span class="ph">[DD/MM/AAAA]</span> &nbsp;·&nbsp; Validade: <span class="ph">[15] dias</span></span>
-    <span>Contato: <span class="ph">[Nome do responsável]</span> · outrolink.agencia@gmail.com</span>
+    <span>Data: <span class="ph">[DD/MM/AAAA]</span> &nbsp;·&nbsp; Validade: <span class="ph">[15]</span> dias</span>
+    <span><span class="ph">[Nome do responsável]</span> · outrolink.agencia@gmail.com</span>
   </div>
 </section>
 
-<!-- 2. CONTEXTO E DIAGNÓSTICO -->
+<!-- 2. CONTEXTO -->
 <section class="page">
-  <div class="head"><img src="../logo_transparente_navy.png" alt="OUTRO LINK"><span class="mono">01 · Contexto</span></div>
+  <div class="hd"><img src="../logo_transparente_navy.png" alt="OUTRO LINK"><span>Proposta comercial</span></div>
   <div class="body">
-    <h2>O que entendemos<br>do seu momento</h2>
-    <hr class="rule">
+    <div class="opener"><div class="num">01</div><h1>O que entendemos<br>do seu momento</h1></div>
+    <div class="pillbar"></div>
     <p class="lead">Com base na conversa e nas respostas do formulário de entrada, estes são os pontos que orientam a proposta. Eles serão aprofundados no briefing e no diagnóstico.</p>
-    <div class="grid2">
-      <div class="card"><h3>Cenário atual</h3><p style="margin-top:2mm"><span class="ph">[Como funciona o marketing da empresa hoje]</span></p></div>
-      <div class="card"><h3>Desafio principal</h3><p style="margin-top:2mm"><span class="ph">[Principal problema que a empresa quer resolver]</span></p></div>
-      <div class="card"><h3>Objetivo</h3><p style="margin-top:2mm"><span class="ph">[Resultado que a empresa quer alcançar]</span></p></div>
-      <div class="card"><h3>Prazo desejado</h3><p style="margin-top:2mm"><span class="ph">[Quando deseja começar]</span></p></div>
+    <div class="cols c2">
+      <div class="card"><h3>Cenário atual</h3><p><span class="ph">[Como funciona o marketing da empresa hoje]</span></p></div>
+      <div class="card"><h3>Desafio principal</h3><p><span class="ph">[Principal problema que a empresa quer resolver]</span></p></div>
+      <div class="card"><h3>Objetivo</h3><p><span class="ph">[Resultado que a empresa quer alcançar]</span></p></div>
+      <div class="card"><h3>Prazo desejado</h3><p><span class="ph">[Quando deseja começar]</span></p></div>
     </div>
-    <div>
-      <h3 style="margin-bottom:2mm">Oportunidades que vemos</h3>
-      <ul>
-        <li><span class="ph">[Oportunidade 1, com evidência observada]</span></li>
-        <li><span class="ph">[Oportunidade 2, com evidência observada]</span></li>
-        <li><span class="ph">[Oportunidade 3, com evidência observada]</span></li>
-      </ul>
-    </div>
-    <p class="note">As oportunidades acima são hipóteses baseadas em informações públicas e na conversa inicial. Elas serão confirmadas no diagnóstico, antes de qualquer execução.</p>
+    <h2>Oportunidades que vemos</h2>
+    <ul>
+      <li><span class="ph">[Oportunidade 1, com a evidência observada]</span></li>
+      <li><span class="ph">[Oportunidade 2, com a evidência observada]</span></li>
+      <li><span class="ph">[Oportunidade 3, com a evidência observada]</span></li>
+    </ul>
+    <div class="callout mt"><p style="margin:0;font-size:9.4pt">As oportunidades acima são hipóteses baseadas em informações públicas e na conversa inicial. Elas serão confirmadas no diagnóstico, antes de qualquer execução.</p></div>
   </div>
-  <div class="foot"><span>OUTRO LINK · outrolink.agencia@gmail.com</span><span>2</span></div>
+  <div class="ft"><span>outrolink.agencia@gmail.com</span><b>OUTRO <i style="font-style:normal;color:var(--muted)">LINK</i> · 2</b></div>
 </section>
 
-<!-- 3. SOLUÇÃO E ESCOPO -->
+<!-- 3. SOLUÇÃO -->
 <section class="page">
-  <div class="head"><img src="../logo_transparente_navy.png" alt="OUTRO LINK"><span class="mono">02 · Solução</span></div>
+  <div class="hd"><img src="../logo_transparente_navy.png" alt="OUTRO LINK"><span>Proposta comercial</span></div>
   <div class="body">
-    <h2>Como a OUTRO LINK<br>vai trabalhar com você</h2>
-    <hr class="rule">
+    <div class="opener"><div class="num">02</div><h1>Como vamos<br>trabalhar com você</h1></div>
+    <div class="pillbar"></div>
     <p class="lead">Nosso método vai do entendimento do negócio à publicação, passando por diagnóstico, planejamento e aprovação. Nada é produzido sem ligação com o objetivo comercial.</p>
-    <div class="grid2">
-      <div class="step"><span class="n">1</span><div><b>Briefing</b><span>Coleta de informações da empresa, público, concorrentes e acessos.</span></div></div>
-      <div class="step"><span class="n">2</span><div><b>Diagnóstico</b><span>Análise de marca, comunicação, redes, concorrência, público e jornada comercial.</span></div></div>
-      <div class="step"><span class="n">3</span><div><b>Planejamento</b><span>Pilares editoriais, calendário, formatos, canais e indicadores.</span></div></div>
-      <div class="step"><span class="n">4</span><div><b>Execução</b><span>Produção das peças, legendas, anúncios e revisão interna.</span></div></div>
-      <div class="step"><span class="n">5</span><div><b>Aprovação</b><span>Validação interna e do cliente antes de qualquer publicação.</span></div></div>
-    </div>
-    <div>
-      <h3 style="margin-bottom:3mm">Pacote proposto</h3>
-      <div class="grid3">
-        <div class="pk"><b>Base</b><div class="v">R$ 1.000<small>/mês</small></div><small>8 posts/mês em 1 rede · gestão de 1 campanha · resumo mensal</small></div>
-        <div class="pk"><b>Crescimento</b><div class="v">R$ 1.500<small>/mês</small></div><small>12 posts/mês + stories · até 2 campanhas · relatório com indicadores</small></div>
-        <div class="pk"><b>Escala</b><div class="v">R$ 2.000<small>/mês</small></div><small>16 posts/mês em 2 redes · anúncios em 2 plataformas · reunião mensal</small></div>
+    <div class="cols c2" style="gap:0 8mm">
+      <div>
+        <div class="step"><span class="n">1</span><div><b>Briefing</b><span>Informações da empresa, público, concorrentes e acessos.</span></div></div>
+        <div class="step"><span class="n">2</span><div><b>Diagnóstico</b><span>Marca, comunicação, redes, concorrência, público e jornada comercial.</span></div></div>
+        <div class="step"><span class="n">3</span><div><b>Planejamento</b><span>Pilares editoriais, calendário, formatos, canais e indicadores.</span></div></div>
       </div>
-      <p class="note" style="margin-top:2.5mm">Pacote escolhido para este projeto: <span class="ph">[Base / Crescimento / Escala / Growth Audit]</span>. A verba dos anúncios está incluída no valor do pacote.</p>
+      <div>
+        <div class="step"><span class="n">4</span><div><b>Execução</b><span>Produção das peças, legendas, anúncios e revisão interna.</span></div></div>
+        <div class="step"><span class="n">5</span><div><b>Aprovação</b><span>Validação interna e do cliente antes de publicar.</span></div></div>
+      </div>
     </div>
-    <div>
-      <h3 style="margin-bottom:2mm">Entregáveis deste projeto</h3>
-      <table>
-        <tr><th>Entregável</th><th>Frequência</th><th>Responsável</th></tr>
+    <h2>Pacote proposto</h2>
+    <div class="cols c3">
+      <div class="card"><h4>Base</h4><div class="big">R$ 1.000</div><div class="sm">por mês</div><p class="sm mt2">12 posts · 4 stories · legendas e hashtags · gestão de 1 campanha</p></div>
+      <div class="card"><h4>Crescimento</h4><div class="big">R$ 1.500</div><div class="sm">por mês</div><p class="sm mt2">20 posts · 8 stories · 4 carrosséis · plano mensal · até 2 campanhas</p></div>
+      <div class="card on"><h4>Escala</h4><div class="big">R$ 2.000</div><div class="sm">por mês</div><p class="sm mt2">30 posts · 12 stories · 8 carrosséis · métricas · anúncios em 2 plataformas</p></div>
+    </div>
+    <p class="note mt2">Pacote escolhido: <span class="ph">[Base / Crescimento / Escala / Growth Audit]</span>. A verba dos anúncios está incluída no valor do pacote.</p>
+    <h2>Entregáveis deste projeto</h2>
+    <table>
+      <thead><tr><th>Entregável</th><th>Frequência</th><th>Responsável</th></tr></thead>
+      <tbody>
         <tr><td><span class="ph">[Entregável 1]</span></td><td><span class="ph">[mensal]</span></td><td>OUTRO LINK</td></tr>
         <tr><td><span class="ph">[Entregável 2]</span></td><td><span class="ph">[mensal]</span></td><td>OUTRO LINK</td></tr>
         <tr><td><span class="ph">[Entregável 3]</span></td><td><span class="ph">[única]</span></td><td>OUTRO LINK</td></tr>
-      </table>
-    </div>
+      </tbody>
+    </table>
   </div>
-  <div class="foot"><span>OUTRO LINK · outrolink.agencia@gmail.com</span><span>3</span></div>
+  <div class="ft"><span>outrolink.agencia@gmail.com</span><b>OUTRO <i style="font-style:normal;color:var(--muted)">LINK</i> · 3</b></div>
 </section>
 
 <!-- 4. CRONOGRAMA E INVESTIMENTO -->
 <section class="page">
-  <div class="head"><img src="../logo_transparente_navy.png" alt="OUTRO LINK"><span class="mono">03 · Cronograma e investimento</span></div>
+  <div class="hd"><img src="../logo_transparente_navy.png" alt="OUTRO LINK"><span>Proposta comercial</span></div>
   <div class="body">
-    <h2>Prazos, valores<br>e condições</h2>
-    <hr class="rule">
-    <div>
-      <h3 style="margin-bottom:2mm">Cronograma de início</h3>
-      <table>
-        <tr><th>Etapa</th><th>Responsável</th><th>Prazo</th></tr>
+    <div class="opener"><div class="num">03</div><h1>Prazos, valores<br>e condições</h1></div>
+    <div class="pillbar"></div>
+    <h2 class="first">Cronograma de início</h2>
+    <table>
+      <thead><tr><th>Etapa</th><th>Responsável</th><th>Prazo</th></tr></thead>
+      <tbody>
         <tr><td>Assinatura do contrato</td><td>Cliente e OUTRO LINK</td><td><span class="ph">[data]</span></td></tr>
         <tr><td>Envio e resposta do briefing</td><td>Cliente</td><td><span class="ph">[data]</span></td></tr>
         <tr><td>Reunião de kick-off</td><td>OUTRO LINK e cliente</td><td><span class="ph">[data]</span></td></tr>
         <tr><td>Cronograma oficial validado</td><td>OUTRO LINK</td><td><span class="ph">[data]</span></td></tr>
         <tr><td>Início da execução</td><td>OUTRO LINK</td><td><span class="ph">[data]</span></td></tr>
-      </table>
-    </div>
-    <div class="card" style="background:var(--navy);border-color:var(--navy);color:#fff">
-      <span class="mono" style="color:var(--cyan)">Investimento</span>
-      <div style="display:flex;justify-content:space-between;align-items:baseline;margin-top:2mm">
-        <h2 style="color:#fff;font-size:26pt"><span class="ph" style="color:#fff;background:rgba(95,168,255,.18);border-color:var(--cyan)">[R$ 0.000]</span><span style="font-size:11pt;font-weight:500;color:#b9c8e6"> / mês</span></h2>
-        <span style="font-size:10pt;color:#b9c8e6">Contrato mínimo: <span class="ph" style="color:#fff;background:rgba(95,168,255,.18);border-color:var(--cyan)">[3] meses</span></span>
+      </tbody>
+    </table>
+    <h2>Investimento</h2>
+    <div class="callout">
+      <div class="eyebrow" style="color:#fff;opacity:.8">Valor mensal</div>
+      <div style="display:flex;justify-content:space-between;align-items:flex-end">
+        <div class="q"><span class="ph">[R$ 0.000]</span> <small>por mês</small></div>
+        <div style="font-size:9.4pt;opacity:.9">Contrato mínimo: <span class="ph">[3]</span> meses</div>
       </div>
     </div>
-    <div>
-      <h3 style="margin-bottom:2mm">Condições de pagamento</h3>
-      <ul>
-        <li>Forma de pagamento: <span class="ph">[PIX / boleto / cartão]</span>, com vencimento no dia <span class="ph">[dia]</span> de cada mês.</li>
-        <li>O projeto começa com contrato assinado, pagamento inicial cumprido e briefing respondido.</li>
-        <li>Alterações de escopo são combinadas por escrito e podem alterar o valor.</li>
-        <li>Reajuste e cancelamento seguem o que estiver definido em contrato.</li>
-      </ul>
-    </div>
-    <p class="note">Os resultados dependem de fatores de mercado e da participação do cliente. A OUTRO LINK não garante vendas nem faturamento; compromete-se com a execução do escopo acordado.</p>
+    <h2>Condições de pagamento</h2>
+    <ul>
+      <li>Forma de pagamento: <span class="ph">[PIX / boleto / cartão]</span>, com vencimento no dia <span class="ph">[dia]</span> de cada mês.</li>
+      <li>O projeto começa com contrato assinado, pagamento inicial cumprido e briefing respondido.</li>
+      <li>Alterações de escopo são combinadas por escrito e podem alterar o valor.</li>
+      <li>Reajuste e cancelamento seguem o que estiver definido em contrato.</li>
+    </ul>
+    <p class="note mt">Os resultados dependem de fatores de mercado e da participação do cliente. A OUTRO LINK não garante vendas nem faturamento; compromete-se com a execução do escopo acordado.</p>
   </div>
-  <div class="foot"><span>OUTRO LINK · outrolink.agencia@gmail.com</span><span>4</span></div>
+  <div class="ft"><span>outrolink.agencia@gmail.com</span><b>OUTRO <i style="font-style:normal;color:var(--muted)">LINK</i> · 4</b></div>
 </section>
 
-<!-- 5. PREMISSAS E ACEITE -->
+<!-- 5. COMBINADOS E ACEITE -->
 <section class="page">
-  <div class="head"><img src="../logo_transparente_navy.png" alt="OUTRO LINK"><span class="mono">04 · Responsabilidades e aceite</span></div>
+  <div class="hd"><img src="../logo_transparente_navy.png" alt="OUTRO LINK"><span>Proposta comercial</span></div>
   <div class="body">
-    <h2>Combinados e<br>próximos passos</h2>
-    <hr class="rule">
-    <div class="grid2">
-      <div class="card"><h3>OUTRO LINK</h3><ul style="margin-top:2mm"><li>Executar o escopo e os prazos acordados.</li><li>Manter o cliente informado do andamento.</li><li>Tratar dados conforme a LGPD.</li><li>Enviar relatório conforme o pacote.</li></ul></div>
-      <div class="card"><h3>Cliente</h3><ul style="margin-top:2mm"><li>Responder o briefing no prazo.</li><li>Liberar os acessos necessários, sem enviar senhas por e-mail ou formulário.</li><li>Aprovar ou pedir ajustes dentro do prazo combinado.</li><li>Indicar um responsável pelas decisões.</li></ul></div>
+    <div class="opener"><div class="num">04</div><h1>Combinados e<br>próximos passos</h1></div>
+    <div class="pillbar"></div>
+    <div class="cols c2">
+      <div class="card navy"><h4>OUTRO LINK</h4><ul class="mt2"><li>Executar o escopo e os prazos acordados.</li><li>Manter o cliente informado do andamento.</li><li>Tratar dados conforme a LGPD.</li><li>Enviar relatório conforme o pacote.</li></ul></div>
+      <div class="card blue"><h4>Cliente</h4><ul class="mt2"><li>Responder o briefing no prazo.</li><li>Liberar os acessos necessários, sem enviar senhas por e-mail ou formulário.</li><li>Aprovar ou pedir ajustes no prazo combinado.</li><li>Indicar um responsável pelas decisões.</li></ul></div>
     </div>
-    <div>
-      <h3 style="margin-bottom:3mm">Próximos passos</h3>
-      <div style="display:grid;gap:3mm">
-        <div class="step"><span class="n">1</span><div><b>Aceite da proposta</b><span>Confirmação por escrito de que o escopo e o valor estão aprovados.</span></div></div>
-        <div class="step"><span class="n">2</span><div><b>Contrato e pagamento inicial</b><span>Assinatura digital e cumprimento das condições iniciais.</span></div></div>
-        <div class="step"><span class="n">3</span><div><b>Briefing, portal e kick-off</b><span>Coleta das informações, criação do portal do cliente e reunião de alinhamento.</span></div></div>
-        <div class="step"><span class="n">4</span><div><b>Cronograma validado</b><span>Início da execução com etapas, prazos e pontos de aprovação definidos.</span></div></div>
-      </div>
-    </div>
-    <p class="note">Esta proposta tem validade de <span class="ph">[15]</span> dias a partir da data de emissão.</p>
+    <h2>Próximos passos</h2>
+    <div class="step"><span class="n">1</span><div><b>Aceite da proposta</b><span>Confirmação por escrito de que o escopo e o valor estão aprovados.</span></div></div>
+    <div class="step"><span class="n">2</span><div><b>Contrato e pagamento inicial</b><span>Assinatura digital e cumprimento das condições iniciais.</span></div></div>
+    <div class="step"><span class="n">3</span><div><b>Briefing, portal e kick-off</b><span>Coleta das informações, criação do portal do cliente e reunião de alinhamento.</span></div></div>
+    <div class="step"><span class="n">4</span><div><b>Cronograma validado</b><span>Início da execução com etapas, prazos e pontos de aprovação definidos.</span></div></div>
+    <p class="note mt">Esta proposta tem validade de <span class="ph">[15]</span> dias a partir da data de emissão.</p>
     <div class="sign"><div>OUTRO LINK<br><span class="ph">[Nome do responsável]</span></div><div>De acordo: <span class="ph">[Nome da empresa]</span><br>Data: ___ / ___ / ______</div></div>
   </div>
-  <div class="foot"><span>OUTRO LINK · outrolink.agencia@gmail.com</span><span>5</span></div>
+  <div class="ft"><span>outrolink.agencia@gmail.com</span><b>OUTRO <i style="font-style:normal;color:var(--muted)">LINK</i> · 5</b></div>
 </section>
 
 </body>
