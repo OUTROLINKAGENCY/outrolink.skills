@@ -1,0 +1,155 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<title>Apresentação comercial | OUTRO LINK</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500&family=Space+Grotesk:wght@500;700&display=swap');
+/* Apresentação OUTRO LINK. 16:9. Troque os campos em [COLCHETES]. Imprima em "Salvar como PDF" (paisagem, sem margens). */
+:root{--blue:#2458D3;--cyan:#5FA8FF;--navy:#0F1A2C;--deep:#0A1220;--ivory:#F4F1EA}
+*{box-sizing:border-box}
+@page{size:1280px 720px;margin:0}
+html,body{margin:0;background:#cfd3da;font-family:'Inter',sans-serif;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+.s{width:1280px;height:720px;margin:0 auto 24px;position:relative;overflow:hidden;page-break-after:always;color:#fff;padding:64px 80px;display:flex;flex-direction:column;
+ background:var(--navy);background-image:radial-gradient(760px 420px at 10% -8%,rgba(36,88,211,.5),transparent 62%),radial-gradient(560px 420px at 108% 108%,rgba(95,168,255,.2),transparent 62%),linear-gradient(rgba(95,168,255,.05) 1px,transparent 1px),linear-gradient(90deg,rgba(95,168,255,.05) 1px,transparent 1px);background-size:auto,auto,48px 48px,48px 48px}
+@media print{html,body{background:none}.s{margin:0}}
+.logo{position:absolute;left:80px;top:48px;height:40px}
+.tag{position:absolute;right:80px;top:56px;font-family:'JetBrains Mono',monospace;font-weight:500;font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:var(--cyan)}
+.num{position:absolute;right:80px;bottom:40px;font-family:'JetBrains Mono',monospace;font-size:12px;color:#7f93b8}
+.in{margin-top:70px;flex:1;display:flex;flex-direction:column;gap:26px}
+h1,h2,h3{font-family:'Space Grotesk','Inter',sans-serif;margin:0;color:#fff;letter-spacing:-.01em}
+h1{font-size:84px;line-height:1}
+h2{font-size:50px;line-height:1.05}
+h3{font-size:24px}
+p{margin:0;font-size:21px;line-height:1.5;color:rgba(244,241,234,.82)}
+.k{font-family:'JetBrains Mono',monospace;font-weight:500;font-size:13px;letter-spacing:.16em;text-transform:uppercase;color:var(--cyan)}
+.line{height:4px;width:120px;background:linear-gradient(90deg,var(--blue),var(--cyan));border-radius:2px}
+.ph{background:rgba(95,168,255,.16);border-bottom:2px dashed var(--cyan);padding:0 4px;border-radius:3px;color:#fff}
+.row{display:grid;gap:22px}
+.c2{grid-template-columns:repeat(2,1fr)}.c3{grid-template-columns:repeat(3,1fr)}.c5{grid-template-columns:repeat(5,1fr)}
+.card{border:1px solid rgba(95,168,255,.26);border-radius:18px;padding:26px;background:linear-gradient(160deg,rgba(20,34,58,.92),rgba(10,18,32,.96))}
+.card p{font-size:17px}
+.card .n{font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:34px;color:var(--cyan);margin-bottom:6px}
+.hl{border-color:var(--cyan);box-shadow:0 0 40px rgba(36,88,211,.35);background:linear-gradient(160deg,rgba(28,50,92,.95),rgba(10,18,32,.96))}
+.price{font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:44px;color:#fff;margin:6px 0 10px}
+.price small{font-size:18px;font-weight:500;color:#9fb5dd}
+ul{margin:0;padding:0;list-style:none;display:grid;gap:9px}
+li{font-size:17px;color:rgba(244,241,234,.86);padding-left:26px;position:relative;line-height:1.35}
+li:before{content:"";position:absolute;left:0;top:5px;width:12px;height:7px;border-left:3px solid var(--cyan);border-bottom:3px solid var(--cyan);transform:rotate(-45deg)}
+.ivory{background:var(--ivory);background-image:none;color:var(--navy)}
+.ivory h1,.ivory h2,.ivory h3{color:var(--navy)}.ivory p{color:#3b4660}
+</style>
+</head>
+<body>
+
+<!-- 1 CAPA -->
+<section class="s">
+  <img class="logo" src="../logo_transparente_branca.png" alt="OUTRO LINK">
+  <span class="tag">Apresentação comercial</span>
+  <div class="in" style="justify-content:center;gap:30px;margin-top:20px">
+    <span class="k">Estratégia e crescimento</span>
+    <h1>Marketing que<br>conecta a empresa<br>às oportunidades.</h1>
+    <div class="line"></div>
+    <p>Preparada para <span class="ph">[Nome da empresa]</span> · <span class="ph">[DD/MM/AAAA]</span></p>
+  </div>
+</section>
+
+<!-- 2 QUEM SOMOS -->
+<section class="s">
+  <img class="logo" src="../logo_transparente_branca.png" alt="OUTRO LINK"><span class="tag">01 · Quem somos</span>
+  <div class="in">
+    <h2>Estratégia e crescimento<br>para empresas de tecnologia.</h2>
+    <div class="line"></div>
+    <p style="max-width:900px">A OUTRO LINK é uma agência de estratégia e crescimento que conecta empresas às oportunidades por meio de posicionamento, aquisição de clientes e inteligência de marketing.</p>
+    <div class="row c3" style="margin-top:auto">
+      <div class="card"><div class="n">01</div><h3>Posicionamento</h3><p>Mensagem clara para quem decide a compra.</p></div>
+      <div class="card"><div class="n">02</div><h3>Aquisição de clientes</h3><p>Conteúdo e anúncios ligados ao objetivo comercial.</p></div>
+      <div class="card"><div class="n">03</div><h3>Inteligência de marketing</h3><p>Indicadores para decidir o próximo passo.</p></div>
+    </div>
+  </div>
+  <span class="num">2</span>
+</section>
+
+<!-- 3 COMO TRABALHAMOS -->
+<section class="s">
+  <img class="logo" src="../logo_transparente_branca.png" alt="OUTRO LINK"><span class="tag">02 · Como trabalhamos</span>
+  <div class="in">
+    <h2>Do briefing à publicação,<br>em cinco etapas.</h2>
+    <div class="line"></div>
+    <div class="row c5" style="margin-top:auto">
+      <div class="card"><div class="n">1</div><h3>Briefing</h3><p>Conhecemos a empresa e o objetivo.</p></div>
+      <div class="card"><div class="n">2</div><h3>Diagnóstico</h3><p>Marca, redes, concorrência e público.</p></div>
+      <div class="card"><div class="n">3</div><h3>Planejamento</h3><p>Pilares, calendário e indicadores.</p></div>
+      <div class="card"><div class="n">4</div><h3>Execução</h3><p>Produção e revisão interna.</p></div>
+      <div class="card"><div class="n">5</div><h3>Aprovação</h3><p>Validação antes de publicar.</p></div>
+    </div>
+    <p style="font-size:18px">Só produzimos o que contribui para o objetivo comercial do cliente.</p>
+  </div>
+  <span class="num">3</span>
+</section>
+
+<!-- 4 GROWTH AUDIT -->
+<section class="s">
+  <img class="logo" src="../logo_transparente_branca.png" alt="OUTRO LINK"><span class="tag">03 · Porta de entrada</span>
+  <div class="in">
+    <h2>Growth Audit:<br>diagnóstico antes de investir.</h2>
+    <div class="line"></div>
+    <div class="row c2" style="margin-top:auto">
+      <div class="card"><h3 style="margin-bottom:12px">O que analisamos</h3>
+        <ul><li>Marca: posicionamento e identidade</li><li>Comunicação: clareza da mensagem</li><li>Redes sociais: conteúdo e presença</li><li>Concorrência: diferenciação e oportunidades</li><li>Público: necessidades e comportamento</li><li>Comercial: jornada de compra e conversão</li></ul></div>
+      <div class="card hl"><h3 style="margin-bottom:12px">O que você recebe</h3>
+        <p>Um diagnóstico com problemas, oportunidades e recomendações, para decidir com clareza o melhor caminho.</p>
+        <div class="price" style="margin-top:26px">Sob consulta</div>
+        <p style="font-size:15px">Escopo e prazo definidos <span class="ph">[na proposta]</span>.</p></div>
+    </div>
+  </div>
+  <span class="num">4</span>
+</section>
+
+<!-- 5 PACOTES -->
+<section class="s">
+  <img class="logo" src="../logo_transparente_branca.png" alt="OUTRO LINK"><span class="tag">04 · Pacotes mensais</span>
+  <div class="in">
+    <h2>Conteúdo e tráfego pago,<br>no ritmo do seu negócio.</h2>
+    <div class="row c3" style="margin-top:auto">
+      <div class="card"><span class="k">Base</span><div class="price">R$ 1.000<small> /mês</small></div>
+        <ul><li>12 posts de feed por mês</li><li>4 artes de stories</li><li>Legendas, hashtags e agendamento</li><li>Gestão de 1 campanha</li></ul></div>
+      <div class="card"><span class="k">Crescimento</span><div class="price">R$ 1.500<small> /mês</small></div>
+        <ul><li>20 posts de feed por mês</li><li>8 stories e 4 carrosséis</li><li>Plano de conteúdo mensal</li><li>Até 2 campanhas</li></ul></div>
+      <div class="card hl"><span class="k">Escala</span><div class="price">R$ 2.000<small> /mês</small></div>
+        <ul><li>30 posts de feed por mês</li><li>12 stories e 8 carrosséis</li><li>Análise mensal de métricas</li><li>Anúncios em 2 plataformas</li></ul></div>
+    </div>
+    <p style="font-size:15px;color:#9fb5dd">A verba dos anúncios está incluída no valor do pacote. Quantidades e valores sujeitos à proposta final.</p>
+  </div>
+  <span class="num">5</span>
+</section>
+
+<!-- 6 COMO COMEÇA -->
+<section class="s">
+  <img class="logo" src="../logo_transparente_branca.png" alt="OUTRO LINK"><span class="tag">05 · Como começa</span>
+  <div class="in">
+    <h2>Da proposta aceita<br>ao projeto ativo.</h2>
+    <div class="line"></div>
+    <div class="row c3" style="margin-top:auto">
+      <div class="card"><div class="n">1</div><h3>Contrato</h3><p>Assinatura digital com escopo, prazos e pagamento.</p></div>
+      <div class="card"><div class="n">2</div><h3>Briefing e portal</h3><p>Coleta das informações e criação do portal do cliente.</p></div>
+      <div class="card"><div class="n">3</div><h3>Kick-off e cronograma</h3><p>Alinhamento e plano de execução validado.</p></div>
+    </div>
+    <p style="font-size:18px">O projeto começa com contrato assinado, pagamento inicial cumprido e briefing respondido.</p>
+  </div>
+  <span class="num">6</span>
+</section>
+
+<!-- 7 ENCERRAMENTO -->
+<section class="s">
+  <img class="logo" src="../logo_transparente_branca.png" alt="OUTRO LINK"><span class="tag">06 · Próximo passo</span>
+  <div class="in" style="justify-content:center;gap:28px">
+    <h1 style="font-size:72px">Vamos conversar<br>sobre o seu projeto?</h1>
+    <div class="line"></div>
+    <p>Responsável: <span class="ph">[Nome]</span> · outrolink.agencia@gmail.com · <span class="ph">[WhatsApp]</span></p>
+  </div>
+  <span class="num">7</span>
+</section>
+
+</body>
+</html>

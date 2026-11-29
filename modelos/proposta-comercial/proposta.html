@@ -1,0 +1,204 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<title>Proposta comercial | OUTRO LINK</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500&family=Space+Grotesk:wght@500;700&display=swap');
+/* Modelo de proposta OUTRO LINK. Troque os campos em [COLCHETES]. Imprima em A4 (Salvar como PDF). */
+:root{--blue:#2458D3;--cyan:#5FA8FF;--navy:#0F1A2C;--deep:#0A1220;--ivory:#F4F1EA;--ink:#14213A;--mute:#5B6678;--line:#D9D4C7}
+*{box-sizing:border-box}
+@page{size:A4;margin:0}
+html,body{margin:0;background:#cfd3da;font-family:'Inter',sans-serif;color:var(--ink);-webkit-print-color-adjust:exact;print-color-adjust:exact}
+.page{width:210mm;height:297mm;margin:0 auto 10mm;background:var(--ivory);position:relative;overflow:hidden;page-break-after:always;display:flex;flex-direction:column}
+@media print{html,body{background:none}.page{margin:0}}
+h1,h2,h3{font-family:'Space Grotesk','Inter',sans-serif;margin:0;color:var(--navy);letter-spacing:-0.01em}
+.mono{font-family:'JetBrains Mono',ui-monospace,monospace;font-weight:500;letter-spacing:.14em;text-transform:uppercase;font-size:9pt}
+.ph{background:rgba(36,88,211,.10);border-bottom:1.5px dashed var(--blue);padding:0 3px;border-radius:3px;color:var(--blue);font-weight:600}
+.head{display:flex;justify-content:space-between;align-items:center;padding:14mm 18mm 0}
+.head img{height:9mm}
+.head .mono{color:var(--blue)}
+.body{padding:10mm 18mm 8mm;flex:1;display:flex;flex-direction:column;gap:7mm}
+.foot{padding:0 18mm 10mm;display:flex;justify-content:space-between;font-size:8.5pt;color:var(--mute)}
+h2{font-size:21pt;line-height:1.1}
+h3{font-size:12.5pt}
+p{margin:0;font-size:10.5pt;line-height:1.55}
+.lead{font-size:11.5pt;color:#26334d}
+.rule{height:2px;background:linear-gradient(90deg,var(--blue),var(--cyan),transparent);border:0;margin:0}
+ul{margin:0;padding-left:5mm;font-size:10.5pt;line-height:1.6}
+.card{background:#fff;border:1px solid var(--line);border-radius:3mm;padding:5mm}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:5mm}
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:4mm}
+table{width:100%;border-collapse:collapse;font-size:10pt}
+th{text-align:left;font-family:'JetBrains Mono',monospace;font-size:8pt;letter-spacing:.12em;text-transform:uppercase;color:var(--blue);padding:2.5mm 3mm;border-bottom:2px solid var(--navy)}
+td{padding:2.8mm 3mm;border-bottom:1px solid var(--line);vertical-align:top}
+.pk{border:1.5px solid var(--line);border-radius:3mm;padding:4mm;background:#fff}
+.pk.on{border-color:var(--blue);background:#EEF3FF}
+.pk b{font-family:'Space Grotesk',sans-serif;font-size:12pt;color:var(--navy)}
+.pk .v{font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:15pt;color:var(--blue);margin-top:1.5mm}
+.pk small{display:block;color:var(--mute);font-size:8.5pt;margin-top:1mm;line-height:1.4}
+.step{display:flex;gap:4mm;align-items:flex-start}
+.step .n{flex:none;width:8mm;height:8mm;border-radius:50%;background:var(--blue);color:#fff;font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:10pt;display:flex;align-items:center;justify-content:center}
+.step b{display:block;font-size:10.5pt;color:var(--navy)}
+.step span{font-size:9.5pt;color:var(--mute)}
+.note{font-size:8.5pt;color:var(--mute);line-height:1.5}
+.sign{display:grid;grid-template-columns:1fr 1fr;gap:12mm;margin-top:auto}
+.sign div{border-top:1.5px solid var(--navy);padding-top:2mm;font-size:9pt;color:var(--mute)}
+/* capa */
+.cover{background:var(--navy);background-image:radial-gradient(520px 340px at 10% -5%,rgba(36,88,211,.55),transparent 62%),radial-gradient(420px 360px at 105% 8%,rgba(95,168,255,.22),transparent 62%),linear-gradient(rgba(95,168,255,.06) 1px,transparent 1px),linear-gradient(90deg,rgba(95,168,255,.06) 1px,transparent 1px);background-size:auto,auto,11mm 11mm,11mm 11mm;color:#fff}
+.cover .top{padding:16mm 18mm 0;display:flex;justify-content:space-between;align-items:center}
+.cover .top img{height:11mm}
+.cover .top .mono{color:var(--cyan)}
+.cover .mid{padding:0 18mm;margin-top:62mm}
+.cover h1{color:#fff;font-size:44pt;line-height:1.02}
+.cover .for{margin-top:9mm;font-size:15pt;color:#cfe0ff}
+.cover .for .ph{color:#fff;background:rgba(95,168,255,.18);border-color:var(--cyan)}
+.cover .bot{margin-top:auto;padding:0 18mm 16mm;display:flex;flex-direction:column;gap:2mm;font-size:9.5pt;color:#b9c8e6}
+.cover .bot .ph{color:#fff;background:rgba(95,168,255,.18);border-color:var(--cyan)}
+.cover .line{height:3px;width:60mm;background:linear-gradient(90deg,var(--blue),var(--cyan));margin-top:8mm}
+</style>
+</head>
+<body>
+
+<!-- 1. CAPA -->
+<section class="page cover">
+  <div class="top"><img src="../logo_transparente_branca.png" alt="OUTRO LINK"><span class="mono">Proposta comercial</span></div>
+  <div class="mid">
+    <span class="mono" style="color:var(--cyan)">Estratégia e crescimento</span>
+    <h1 style="margin-top:4mm">Proposta<br>comercial</h1>
+    <div class="line"></div>
+    <div class="for">Preparada para <span class="ph">[Nome da empresa]</span></div>
+  </div>
+  <div class="bot">
+    <span>Data: <span class="ph">[DD/MM/AAAA]</span> &nbsp;·&nbsp; Validade: <span class="ph">[15] dias</span></span>
+    <span>Contato: <span class="ph">[Nome do responsável]</span> · outrolink.agencia@gmail.com</span>
+  </div>
+</section>
+
+<!-- 2. CONTEXTO E DIAGNÓSTICO -->
+<section class="page">
+  <div class="head"><img src="../logo_transparente_navy.png" alt="OUTRO LINK"><span class="mono">01 · Contexto</span></div>
+  <div class="body">
+    <h2>O que entendemos<br>do seu momento</h2>
+    <hr class="rule">
+    <p class="lead">Com base na conversa e nas respostas do formulário de entrada, estes são os pontos que orientam a proposta. Eles serão aprofundados no briefing e no diagnóstico.</p>
+    <div class="grid2">
+      <div class="card"><h3>Cenário atual</h3><p style="margin-top:2mm"><span class="ph">[Como funciona o marketing da empresa hoje]</span></p></div>
+      <div class="card"><h3>Desafio principal</h3><p style="margin-top:2mm"><span class="ph">[Principal problema que a empresa quer resolver]</span></p></div>
+      <div class="card"><h3>Objetivo</h3><p style="margin-top:2mm"><span class="ph">[Resultado que a empresa quer alcançar]</span></p></div>
+      <div class="card"><h3>Prazo desejado</h3><p style="margin-top:2mm"><span class="ph">[Quando deseja começar]</span></p></div>
+    </div>
+    <div>
+      <h3 style="margin-bottom:2mm">Oportunidades que vemos</h3>
+      <ul>
+        <li><span class="ph">[Oportunidade 1, com evidência observada]</span></li>
+        <li><span class="ph">[Oportunidade 2, com evidência observada]</span></li>
+        <li><span class="ph">[Oportunidade 3, com evidência observada]</span></li>
+      </ul>
+    </div>
+    <p class="note">As oportunidades acima são hipóteses baseadas em informações públicas e na conversa inicial. Elas serão confirmadas no diagnóstico, antes de qualquer execução.</p>
+  </div>
+  <div class="foot"><span>OUTRO LINK · outrolink.agencia@gmail.com</span><span>2</span></div>
+</section>
+
+<!-- 3. SOLUÇÃO E ESCOPO -->
+<section class="page">
+  <div class="head"><img src="../logo_transparente_navy.png" alt="OUTRO LINK"><span class="mono">02 · Solução</span></div>
+  <div class="body">
+    <h2>Como a OUTRO LINK<br>vai trabalhar com você</h2>
+    <hr class="rule">
+    <p class="lead">Nosso método vai do entendimento do negócio à publicação, passando por diagnóstico, planejamento e aprovação. Nada é produzido sem ligação com o objetivo comercial.</p>
+    <div class="grid2">
+      <div class="step"><span class="n">1</span><div><b>Briefing</b><span>Coleta de informações da empresa, público, concorrentes e acessos.</span></div></div>
+      <div class="step"><span class="n">2</span><div><b>Diagnóstico</b><span>Análise de marca, comunicação, redes, concorrência, público e jornada comercial.</span></div></div>
+      <div class="step"><span class="n">3</span><div><b>Planejamento</b><span>Pilares editoriais, calendário, formatos, canais e indicadores.</span></div></div>
+      <div class="step"><span class="n">4</span><div><b>Execução</b><span>Produção das peças, legendas, anúncios e revisão interna.</span></div></div>
+      <div class="step"><span class="n">5</span><div><b>Aprovação</b><span>Validação interna e do cliente antes de qualquer publicação.</span></div></div>
+    </div>
+    <div>
+      <h3 style="margin-bottom:3mm">Pacote proposto</h3>
+      <div class="grid3">
+        <div class="pk"><b>Base</b><div class="v">R$ 1.000<small>/mês</small></div><small>8 posts/mês em 1 rede · gestão de 1 campanha · resumo mensal</small></div>
+        <div class="pk"><b>Crescimento</b><div class="v">R$ 1.500<small>/mês</small></div><small>12 posts/mês + stories · até 2 campanhas · relatório com indicadores</small></div>
+        <div class="pk"><b>Escala</b><div class="v">R$ 2.000<small>/mês</small></div><small>16 posts/mês em 2 redes · anúncios em 2 plataformas · reunião mensal</small></div>
+      </div>
+      <p class="note" style="margin-top:2.5mm">Pacote escolhido para este projeto: <span class="ph">[Base / Crescimento / Escala / Growth Audit]</span>. A verba dos anúncios está incluída no valor do pacote.</p>
+    </div>
+    <div>
+      <h3 style="margin-bottom:2mm">Entregáveis deste projeto</h3>
+      <table>
+        <tr><th>Entregável</th><th>Frequência</th><th>Responsável</th></tr>
+        <tr><td><span class="ph">[Entregável 1]</span></td><td><span class="ph">[mensal]</span></td><td>OUTRO LINK</td></tr>
+        <tr><td><span class="ph">[Entregável 2]</span></td><td><span class="ph">[mensal]</span></td><td>OUTRO LINK</td></tr>
+        <tr><td><span class="ph">[Entregável 3]</span></td><td><span class="ph">[única]</span></td><td>OUTRO LINK</td></tr>
+      </table>
+    </div>
+  </div>
+  <div class="foot"><span>OUTRO LINK · outrolink.agencia@gmail.com</span><span>3</span></div>
+</section>
+
+<!-- 4. CRONOGRAMA E INVESTIMENTO -->
+<section class="page">
+  <div class="head"><img src="../logo_transparente_navy.png" alt="OUTRO LINK"><span class="mono">03 · Cronograma e investimento</span></div>
+  <div class="body">
+    <h2>Prazos, valores<br>e condições</h2>
+    <hr class="rule">
+    <div>
+      <h3 style="margin-bottom:2mm">Cronograma de início</h3>
+      <table>
+        <tr><th>Etapa</th><th>Responsável</th><th>Prazo</th></tr>
+        <tr><td>Assinatura do contrato</td><td>Cliente e OUTRO LINK</td><td><span class="ph">[data]</span></td></tr>
+        <tr><td>Envio e resposta do briefing</td><td>Cliente</td><td><span class="ph">[data]</span></td></tr>
+        <tr><td>Reunião de kick-off</td><td>OUTRO LINK e cliente</td><td><span class="ph">[data]</span></td></tr>
+        <tr><td>Cronograma oficial validado</td><td>OUTRO LINK</td><td><span class="ph">[data]</span></td></tr>
+        <tr><td>Início da execução</td><td>OUTRO LINK</td><td><span class="ph">[data]</span></td></tr>
+      </table>
+    </div>
+    <div class="card" style="background:var(--navy);border-color:var(--navy);color:#fff">
+      <span class="mono" style="color:var(--cyan)">Investimento</span>
+      <div style="display:flex;justify-content:space-between;align-items:baseline;margin-top:2mm">
+        <h2 style="color:#fff;font-size:26pt"><span class="ph" style="color:#fff;background:rgba(95,168,255,.18);border-color:var(--cyan)">[R$ 0.000]</span><span style="font-size:11pt;font-weight:500;color:#b9c8e6"> / mês</span></h2>
+        <span style="font-size:10pt;color:#b9c8e6">Contrato mínimo: <span class="ph" style="color:#fff;background:rgba(95,168,255,.18);border-color:var(--cyan)">[3] meses</span></span>
+      </div>
+    </div>
+    <div>
+      <h3 style="margin-bottom:2mm">Condições de pagamento</h3>
+      <ul>
+        <li>Forma de pagamento: <span class="ph">[PIX / boleto / cartão]</span>, com vencimento no dia <span class="ph">[dia]</span> de cada mês.</li>
+        <li>O projeto começa com contrato assinado, pagamento inicial cumprido e briefing respondido.</li>
+        <li>Alterações de escopo são combinadas por escrito e podem alterar o valor.</li>
+        <li>Reajuste e cancelamento seguem o que estiver definido em contrato.</li>
+      </ul>
+    </div>
+    <p class="note">Os resultados dependem de fatores de mercado e da participação do cliente. A OUTRO LINK não garante vendas nem faturamento; compromete-se com a execução do escopo acordado.</p>
+  </div>
+  <div class="foot"><span>OUTRO LINK · outrolink.agencia@gmail.com</span><span>4</span></div>
+</section>
+
+<!-- 5. PREMISSAS E ACEITE -->
+<section class="page">
+  <div class="head"><img src="../logo_transparente_navy.png" alt="OUTRO LINK"><span class="mono">04 · Responsabilidades e aceite</span></div>
+  <div class="body">
+    <h2>Combinados e<br>próximos passos</h2>
+    <hr class="rule">
+    <div class="grid2">
+      <div class="card"><h3>OUTRO LINK</h3><ul style="margin-top:2mm"><li>Executar o escopo e os prazos acordados.</li><li>Manter o cliente informado do andamento.</li><li>Tratar dados conforme a LGPD.</li><li>Enviar relatório conforme o pacote.</li></ul></div>
+      <div class="card"><h3>Cliente</h3><ul style="margin-top:2mm"><li>Responder o briefing no prazo.</li><li>Liberar os acessos necessários, sem enviar senhas por e-mail ou formulário.</li><li>Aprovar ou pedir ajustes dentro do prazo combinado.</li><li>Indicar um responsável pelas decisões.</li></ul></div>
+    </div>
+    <div>
+      <h3 style="margin-bottom:3mm">Próximos passos</h3>
+      <div style="display:grid;gap:3mm">
+        <div class="step"><span class="n">1</span><div><b>Aceite da proposta</b><span>Confirmação por escrito de que o escopo e o valor estão aprovados.</span></div></div>
+        <div class="step"><span class="n">2</span><div><b>Contrato e pagamento inicial</b><span>Assinatura digital e cumprimento das condições iniciais.</span></div></div>
+        <div class="step"><span class="n">3</span><div><b>Briefing, portal e kick-off</b><span>Coleta das informações, criação do portal do cliente e reunião de alinhamento.</span></div></div>
+        <div class="step"><span class="n">4</span><div><b>Cronograma validado</b><span>Início da execução com etapas, prazos e pontos de aprovação definidos.</span></div></div>
+      </div>
+    </div>
+    <p class="note">Esta proposta tem validade de <span class="ph">[15]</span> dias a partir da data de emissão.</p>
+    <div class="sign"><div>OUTRO LINK<br><span class="ph">[Nome do responsável]</span></div><div>De acordo: <span class="ph">[Nome da empresa]</span><br>Data: ___ / ___ / ______</div></div>
+  </div>
+  <div class="foot"><span>OUTRO LINK · outrolink.agencia@gmail.com</span><span>5</span></div>
+</section>
+
+</body>
+</html>
