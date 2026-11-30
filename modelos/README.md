@@ -8,6 +8,7 @@ Modelos de documentos comerciais na identidade da OUTRO LINK. Cada modelo é um 
 | `apresentacao/` | `apresentacao.html` | 16:9, 7 slides |
 | `contrato/` | `contrato.html` | A4, 3 páginas (revisar com advogado) |
 | `calendario-conteudo/` | `calendario.html` | A4 paisagem, 2 páginas |
+| `relatorio-metricas/` | `relatorio.html` | A4, 3 páginas |
 
 Os PDFs `*-modelo.pdf` são só uma pré-visualização com os campos em branco. As logos ficam nesta pasta (`logo_transparente_*.png`).
 
