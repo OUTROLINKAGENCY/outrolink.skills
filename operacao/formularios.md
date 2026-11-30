@@ -6,12 +6,14 @@ Mapa dos formulários do processo da OUTRO LINK, com base no material de Onboard
 
 ## 1. Formulário de entrada (antes da proposta, Comercial)
 
+**Hoje a entrada acontece pelo formulário do site (https://www.outrolink.com.br): o cliente responde e, ao enviar, as respostas chegam no WhatsApp da OUTRO LINK. Cada lead deve ser registrado na planilha "OUTRO LINK · Leads e Clientes", aba Leads, no mesmo dia, com responsável e próxima ação com data.** O formulário do Jotform abaixo fica como alternativa.
+
 Objetivo: entender o negócio e ver se a necessidade combina com os serviços da OUTRO LINK.
 Link (Jotform): https://form.jotform.com/263317048374055
 
 Campos: Empresa (nome e segmento) · Contato (nome, e-mail, WhatsApp) · Website e redes sociais · Serviço procurado · Cenário atual · Desafio · Objetivo · Investimento (faixa) · Prazo · Decisão (quem participa da contratação).
 
-Fluxo: cliente envia → Jotform avisa por e-mail (outrolink.agencia@gmail.com) → Comercial analisa e define o status → lead qualificado avança para reunião ou proposta.
+Fluxo (Jotform, alternativo): cliente envia → Jotform avisa por e-mail (outrolink.agencia@gmail.com) → Comercial analisa e define o status → lead qualificado avança para reunião ou proposta.
 A qualificação final nunca é automatizada.
 Resultados possíveis: Proposta enviada · Aguardando retorno · Em negociação · Aprovada · Não qualificado · Oportunidade futura.
 
