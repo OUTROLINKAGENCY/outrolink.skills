@@ -35,10 +35,9 @@ Pasta [`modelos/`](../modelos): proposta comercial, apresentação, contrato, ca
 
 | Pacote | Valor mensal | Inclui |
 | --- | --- | --- |
-| Base | R$ 1.000 | 12 posts, 4 stories, legendas e hashtags, 1 campanha |
-| Crescimento | R$ 1.500 | 20 posts, 8 stories, 4 carrosséis, plano mensal, até 2 campanhas |
-| Escala | R$ 2.000 | 30 posts, 12 stories, 8 carrosséis, métricas, anúncios em 2 plataformas |
-| Growth Audit | Sob consulta | Diagnóstico estratégico, porta de entrada |
+| Growth Audit | R$ 1.000 | 12 posts, 4 stories, legendas e hashtags, 1 campanha |
+| Growth System | R$ 1.500 | 20 posts, 8 stories, 4 carrosséis, plano mensal, até 2 campanhas |
+| Growth Management | R$ 2.000 | 30 posts, 12 stories, 8 carrosséis, métricas, anúncios em 2 plataformas |
 
 A verba dos anúncios está incluída no valor do pacote. Valores e escopos são sugestões a confirmar.
 
